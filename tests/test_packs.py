@@ -69,7 +69,7 @@ class ManifestTest(PackHome):
         self.assertLessEqual({"humanizer", "improve", "nothing-design", "stageshow", "harvest", "clash",
                               "comb", "refresh", "handoff", "ship", "anatomy", "tone",
                               "spec", "anvil", "recall", "maestro", "folio", "blueprint", "wire", "graphify",
-                              "assay", "stem"}, items.keys())
+                              "assay", "stem", "senior-workflow"}, items.keys())
         repo = adapters.repo_root()
         for name in (n for n, p in items.items() if p["source"] == "local"):
             with self.subTest(name=name):

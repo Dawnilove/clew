@@ -16,7 +16,7 @@ DISABLED_SKILLS = ".clew-disabled-skills"
 _LENS_NAME = re.compile(r"^[A-Za-z0-9._-]{1,40}$")
 
 BUILTIN_LENSES: dict[str, list[str]] = {
-    "core": ["evolve", "spec", "anvil", "ship", "handoff"],
+    "core": ["evolve", "spec", "anvil", "ship", "handoff", "senior-workflow"],
     "web": ["evolve", "spec", "anvil", "ship", "clash", "stageshow", "anatomy"],
     "research": ["evolve", "assay", "stem", "folio", "recall", "harvest", "graphify"],
     "embedded": ["evolve", "spec", "anvil", "wire", "stem", "anatomy", "ship"],

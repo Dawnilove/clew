@@ -288,7 +288,7 @@
   {
     "name": "senior-workflow",
     "kind": "skill",
-    "description": "실무 시니어 방식(작업 등급·브랜치 격리·5줄 스펙·숫자 DoD·비목표 차단·타임박스·이탈 복구·원자적 커밋·검증 게이트·결정/함정 기록·3줄 회고)으로 작업을 완주한다.",
+    "description": "core 스킬(spec·anvil·ship·handoff)을 조합해 브랜치 격리·숫자 DoD·3대 정지 브레이크·능동 체득·델타 회고로 작업을 완주하는 상위 오케스트레이터.",
     "source": "local",
     "license": "MIT",
     "agents": ["claude", "codex", "antigravity"]

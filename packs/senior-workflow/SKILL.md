@@ -1,6 +1,6 @@
 ---
 name: senior-workflow
-description: "/senior-workflow" 또는 "시니어 방식으로" 요청하거나 기능·버그·실험을 브랜치 격리부터 병합·회고까지 완주할 때 사용한다. core 스킬(spec·anvil·ship·handoff)을 조합하는 상위 생명주기 오케스트레이터다.
+description: 기능 구현·버그 수정·리팩토링·실험 등 코드 변경 작업을 시작할 때 기본으로 자동 적용한다(파일 1개 오타·문구·주석은 S등급 면제). core 스킬(spec·anvil·ship·handoff)을 조합하는 상위 생명주기 오케스트레이터다.
 ---
 
 # 실무 시니어 워크플로우 (`senior-workflow`)

@@ -288,7 +288,7 @@
   {
     "name": "senior-workflow",
     "kind": "skill",
-    "description": "core 스킬(spec·anvil·ship·handoff)을 조합해 브랜치 격리·숫자 DoD·3대 정지 브레이크·능동 체득·델타 회고로 작업을 완주하는 상위 오케스트레이터.",
+    "description": "코드 변경 작업(기능·버그·리팩토링·실험) 시작 시 기본 자동 적용(S등급 면제). core 스킬(spec·anvil·ship·handoff)을 조합하는 상위 생명주기 오케스트레이터.",
     "source": "local",
     "license": "MIT",
     "agents": ["claude", "codex", "antigravity"]
